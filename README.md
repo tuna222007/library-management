@@ -1,0 +1,1 @@
+this is a small homework that i have done when learning go
